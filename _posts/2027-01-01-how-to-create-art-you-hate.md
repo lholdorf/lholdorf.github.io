@@ -4,7 +4,7 @@ title: "How to create art you hate"
 date: 2027-01-01
 ---
 
-![art I created](/assets/IMG_0157.png)
+![art I created](/assets/IMG_0157.PNG)
 
 Over the past 18 years of being a musician, I’ve spent a lot of time and energy creating art. For most of these creations, I didn’t enjoy the process, nor the final result. It was unfulfilling, not good enough, not what I wanted etc. I’ve recently been reflecting on these experiences and why this has been the case. How did I end up disliking so much of the experience of creating?
 
