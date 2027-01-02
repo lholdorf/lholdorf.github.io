@@ -1,6 +1,7 @@
 title: Let me think about it
 description: Collecting my thoughts with words in pursuit of understanding
 remote_theme: riggraz/no-style-please
+future: true
 
 theme_config:
   appearance: "light" # can be "light", "dark" or "auto"
